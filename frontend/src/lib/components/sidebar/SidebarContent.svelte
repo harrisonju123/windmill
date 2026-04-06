@@ -17,6 +17,7 @@
 		BookOpen,
 		ServerCog,
 		Boxes,
+		Bot,
 		Calendar,
 		DollarSign,
 		Eye,
@@ -211,6 +212,13 @@
 			aiId: 'sidebar-menu-link-home',
 			aiDescription:
 				"Button to navigate to home which contains all the user's scripts, flows and apps"
+		},
+		{
+			label: 'Agent',
+			href: `${base}/agent`,
+			icon: Bot,
+			aiId: 'sidebar-menu-link-agent',
+			aiDescription: 'Button to navigate to the Revenue Ops AI agent for building flows and apps'
 		},
 		{
 			label: 'Runs',
